@@ -1,0 +1,4 @@
+/pics/*.psd
+/logs/*.*
+/docs/*.xls
+*.lst.txt
